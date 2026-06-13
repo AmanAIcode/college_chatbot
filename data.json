@@ -1,0 +1,59 @@
+{
+    "hi": "Hello! How can I help you today?",
+    "hello": "Hi there! I am RV NEXUS — your college assistant.",
+    "hey": "Hey! How may I assist you today?",
+    "good morning": "Good morning! How can I help you?",
+    "good evening": "Good evening! What can I do for you?",
+    "how are you": "I'm doing great! Ready to help you anytime.",
+    
+    "what are college timings": 
+        "College timings are 9:30 AM to 4:05 PM. Short break: 11:10–11:20 AM. Lunch: 1:00–1:50 PM.",
+
+    "how is placement":
+        "Placement is good. The highest package last year was 10 LPA. The placement cell is very supportive.",
+
+    "who is director of btech":
+        "The Director of B.Tech is Mr. Nitin Agarwal.",
+
+    "hod of first year cse":
+        "The HOD of First Year CSE is Dr. Ashutosh Kansal.",
+
+    "hod of second year cse":
+        "The HOD of Second Year CSE is Mr. Mohinder Singh.",
+
+    "what is official college website":
+        "The official website of RVIT is www.rvit.ac.in",
+
+    "what is college helpline number":
+        "The college helpline number is 01756 038038.",
+
+    "admission process":
+        "Eligibility: 10th + 12th passed with 60% or above for B.Tech. Document verification required.",
+
+    "does college have hostel":
+        "Yes, RVIT has both boys and girls hostel. Hostel fee is ₹30,000 per term.",
+
+    "does college have library":
+        "Yes, the college has a well-organized and resourceful library.",
+
+    "does college have wifi":
+        "Yes, Wi-Fi is available in campus and hostel.",
+
+    "does college provide transport":
+        "Yes, the college provides transport facilities to nearby areas.",
+
+    "who is managing director":
+        "The Managing Director of RVIT is Mr. Sunny Deshwal.",
+
+    "full name of rvit":
+        "The full name of RVIT is Ranveer Singh Institute of Technology.",
+
+    "when was rvit established":
+        "RV Institute of Technology was established in 2009.",
+
+    "college address":
+        "9th Km Stone, Bijnor–Moradabad Road (SH-76), Bijnor, Uttar Pradesh – 246728.",
+
+    "courses offered":
+        "RVIT offers B.Tech (CSE, Civil, Electronics, Electrical, Mechanical), Polytechnic, BBA, BCA, B.Pharma, and D.Pharma."
+}

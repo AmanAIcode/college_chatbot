@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('images/college_wallpaper.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.dark {
+    background: #050505 !important;
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 10px 12px;
+    border-radius: 50%;
+    background: rgba(0, 255, 255, 0.3);
+    border: 2px solid cyan;
+    color: cyan;
+}
+
+.container {
+    width: 480px;
+    margin: 80px auto;
+    background: rgba(0,0,0,0.65);
+    border-radius: 20px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0,255,255,0.4);
+}
+
+.header {
+    text-align: center;
+}
+
+.bot-logo {
+    width: 90px;
+    filter: drop-shadow(0 0 10px cyan);
+}
+
+h1 {
+    font-size: 40px;
+    color: cyan;
+    text-shadow: 0 0 12px cyan;
+}
+
+.chat-window {
+    height: 420px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.message {
+    display: flex;
+    margin: 12px 0;
+    align-items: center;
+}
+
+.user-message {
+    justify-content: flex-end;
+}
+
+.bot-message {
+    justify-content: flex-start;
+}
+
+.msg-text {
+    max-width: 65%;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 1.4;
+    animation: fadeIn .3s;
+}
+
+.user-message .msg-text {
+    background: rgba(255,255,255,0.2);
+    border: 1px solid white;
+    color: white;
+    margin-right: 10px;
+}
+
+.bot-message .msg-text {
+    background: rgba(0,255,255,0.2);
+    border: 1px solid cyan;
+    color: cyan;
+    margin-left: 10px;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    filter: drop-shadow(0 0 6px cyan);
+}
+
+/* TYPING ANIMATION */
+.typing-dots span {
+    height: 8px;
+    width: 8px;
+    background: cyan;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 3px;
+    animation: blink 1.4s infinite both;
+}
+
+@keyframes blink {
+    0% { opacity: .2; }
+    20% { opacity: 1; }
+    100% { opacity: .2; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0px); }
+}
+
+/* INPUT AREA */
+.input-area {
+    display: flex;
+    margin-top: 15px;
+    align-items: center;
+}
+
+/* REFRESH BUTTON NEW */
+#refresh-btn {
+    padding: 0 15px;
+    font-size: 22px;
+    border: 1px solid cyan;
+    background: rgba(0,255,255,0.3);
+    color: cyan;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.2s ease;
+}
+
+#refresh-btn:hover {
+    background: rgba(0,255,255,0.5);
+    transform: scale(1.1);
+}
+
+/* INPUT BOX */
+#user-input {
+    flex: 1;
+    padding: 12px;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid cyan;
+    color: cyan;
+    border-radius: 10px;
+}
+
+/* SEND BUTTON */
+#send-btn {
+    padding: 10px 20px;
+    margin-left: 10px;
+    border: 1px solid cyan;
+    background: rgba(0,255,255,0.3);
+    color: cyan;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#send-btn:hover {
+    background: rgba(0,255,255,0.5);
+    transform: scale(1.05);
+}
